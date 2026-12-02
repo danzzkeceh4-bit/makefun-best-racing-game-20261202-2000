@@ -1,5 +1,8 @@
 # Lintasan Senja
 
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/danzzkeceh4-bit/makefun-best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/danzzkeceh4-bit/makefun-best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 [![Build](https://github.com/danzzkeceh4-bit/makefun-best-racing-game-20261202-2000/actions/workflows/ci.yml/badge.svg)](https://github.com/danzzkeceh4-bit/makefun-best-racing-game-20261202-2000/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![make.fun bounty](https://img.shields.io/badge/make.fun-best--racing--game-ff7a1a)](https://make.fun/bounty/best-racing-game-20261202-2000)
